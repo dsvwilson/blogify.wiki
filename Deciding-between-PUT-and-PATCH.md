@@ -6,4 +6,4 @@ When implementing the endpoint to [edit a blog post](https://github.com/dsvwilso
 
 2. **PATCH appeals more**: PATCH just says "Update this field". That is basically what a client would be trying to do when sending a request to edit a post. I lean towards using tools and methods that solve problems effectively and efficiently and PATCH is more built for editing a resource than PUT - in my opinion.
 
-3. **It is less used and less preferred**: I feel like going the path that most people prefer less means a better learning experience for me. PATCH is said to be less used used it is a newer standard than PUT for updating resources. So I decided to consider using it and eventually decided to settle for it for the first reason stated above especially.
+3. **It is less used and less preferred**: I feel like going the path that most people prefer less means a better learning experience for me. PATCH is said to be less used as it is a newer standard than PUT for updating resources. So I decided to consider using it and eventually decided to settle for it for the first reason stated above especially.
