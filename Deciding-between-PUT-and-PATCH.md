@@ -1,0 +1,9 @@
+I am in the habit of evaluating my choices in problem solving. I do not always just go for the available or even more popular option but for what works best to solve the case I am working on, and also what would be efficient in the long run.
+
+When implementing the endpoint to [edit a blog post](https://github.com/dsvwilson/blogify/blob/main/app/api/blogpost.py) on Blogify, I had the option of choosing either PUT or PATCH, both idempotent (at least in my case). I used PATCH, but why?
+
+1. **Thinking ahead**: Presently, just the title and post content need to be edited, so the payload is small. However, as I continue to work on this project and more functionality is added, the payload for editing a blog post is likely to substantially increase. My choice to use PATCH is in anticipation of a better future for this project than where it is currently. It will be more efficient to PATCH a part of the payload than update the entire resource.
+
+2. **PATCH appeals more**: PATCH just says "Update this field". That is basically what a client would be trying to do when sending a request to edit a post. I lean towards using tools and methods that solve problems effectively and efficiently and PATCH is more built for editing a resource than PUT - in my opinion.
+
+3. **It is less used and less preferred**: I feel like going the path that most people prefer less means a better learning experience for me. PATCH is said to be less used used it is a newer standard than PUT for updating resources. So I decided to consider using it and eventually decided to settle for it for the first reason stated above especially.
